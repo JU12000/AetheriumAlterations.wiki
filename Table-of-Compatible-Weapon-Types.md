@@ -1,5 +1,9 @@
+# Weapon Compatability
+
+## Determining Weapon Compatability
 In order for Weapons to be compatible their forms MUST have the following fields for each type.
 
+### Table of Weapon Types
 | Weapon Type | Animation Type | Keywords           |
 | :---------: | :------------: | :----------------: |
 | Battleaxe   | TwoHandAxe     | WeapTypeBattleaxe  |
