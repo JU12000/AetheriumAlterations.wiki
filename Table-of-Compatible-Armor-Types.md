@@ -1,10 +1,18 @@
-In order for armors to be compatible, they must contain the armor slots listed on the table below and all of their armor addons must match exactly to the armor slots and races of the armor addons associated with their type. If you don't have all the armor addons listed in the table the armor will still work, but if you have an armor addon that isn't in the table it will not.
+# Armor Compatability
 
-| Armor Type    | Armor Slots | Armor Addons               |
-| :--------:    | :---------: | :------------------------: |
-| Amulet        | 35          | [1](#Amulet-Armor-Addon-1) | AncientNordAmulet
+## Determining Compatability
+In order for Armors to be compatible their forms MUST have the following:
+1. The Armor form must use exactly the same listed armor slots as a type on the table below
+1. The Armor must have as many or fewer Armor Addons as listed in the table below for that armors type
+1. Each Armor Addon the Armor has must match up armor slots and races exactly with at least one Armor Addon listed in the table below for that armors type
+
+### Armor Compatability Table
+| Armor Type    | Armor Slots | Armor Addons                                  |
+| :--------:    | :---------: | :-------------------------------------------: |
+| Amulet        | 35          | [Amulet Armor Addon 1](#Amulet-Armor-Addon-1) | AncientNordAmulet
 | Full Clothing | 32, 33, 37  | [1](#Full-Clothing-AA-1)   | ArmorAfflicted
 
+### Armor Addon List
 ##### Amulet Armor Addon 1
 
 Armor Slots: 35
