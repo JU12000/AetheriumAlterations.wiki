@@ -3,9 +3,9 @@
 ## Determining Compatibility
 
 In order for Armors to be compatible their forms MUST have the following:
-1. The Armor form must use exactly the same listed armor slots as a type on the table below
-1. The Armor must have as many or fewer Armor Addons as listed in the table below for that armors type
-1. Each Armor Addon the Armor has must match up armor slots and races exactly with at least one Armor Addon listed in the table below for that armors type
+1. The Armor form must use exactly the same listed armor slots as a type on the table below, that is the armors type.
+1. The Armor must have as many or fewer Armor Addons as listed in the table below for that armors type.
+1. Each Armor Addon the Armor has must match up armor slots and races exactly with at least one Armor Addon listed in the table below for that armors type.
 
 ### Armor Compatibility Table
 
