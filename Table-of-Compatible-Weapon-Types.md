@@ -1,98 +1,39 @@
-# Armor Compatibility
+# Weapon Compatibility
 
-## Determining Compatibility
+## Determining Weapon Compatibility
 
-In order for armors to be functionally compatible the armor must be marked playable and the following must be true:
+In order for weapons to be functionally compatible the weapon must be marked playable and the following must be true:
 
-1. The armor's type, determined by the combination of at least one keyword and exactly one slot set should occur in the first table below.
-1. The armor should not have any scripts attached to it's base form. However additional keywords will be copied to the transmuted armor.
-1. Fields in the first table below should match the armor record for that armor type according to the following rules.
-1. The armor should contain one set from the valid slot sets listed in the table for that armor type.
-1. The armor should contain one or more armor addons which handle the armor addon combinations listed [here](#armor-addon-combinations). Additional armor addons and races are ignored.
+1. The weapon's type, determined by the combination of the weapons Animation Type and Keywords should occur in the first table below
+1. Fields in the first table below should match the weapon record exactly.
+1. The weapon should not have any scripts attached to it's base form. However additional keywords will be copied to the transmuted weapon.
 
-Fields in the second table below should match the armor record and all armor addon records to be visually compatible, but are not required for functional compatability. Please note the value for weapon adjust is the minimum value needed not to clip with any combination of transmuted armors of that type. In practice meeting this value may cause weapons to float away from the majority of armors, the value is still listed for clarity.
+Fields in the second table below should match the weapon record to be visually compatible, but are not required for functional compatability.
 
-## Armor Compatibility Table
+### Weapon Compatibility Table
 
-|   Armor Type   |            Keywords            |      Valid Slot Sets       |
-| :------------: | :----------------------------: | :------------------------: |
-|     Boots      |           ArmorBoots           |            [37]            |
-|    Circlet     |        ClothingCirclet         |            [42]            |
-|    Clothes     |  ArmorClothing, ClothingBody   |     [32], [31, 32, 42]     |
-|    Cuirass     |          ArmorCuirass          |            [32]            |
-|   Gauntlets    |         ArmorGauntlets         |            [33]            |
-|     Gloves     |         ArmorClothing          |            [33]            |
-|      Hat       |  ArmorClothing, ClothingHead   |       [42], [31, 42]       |
-|     Helmet     |          ArmorHelmet           | [31, 42], [30, 31, 42, 43] |
-|      Mask      |          ArmorHelmet           |          [30, 42]          |
-|    Necklace    | ArmorJewelry, ClothingNecklace |            [35]            |
-|      Ring      |   ArmorJewelry, ClothingRing   |            [36]            |
-| Shield - Heavy |          ArmorShield           |            [39]            |
-| Shield - Light |          ArmorShield           |            [39]            |
-|     Shoes      |  ArmorClothing, ClothingFeet   |            [37]            |
+| Weapon Type | Animation Type |      Keywords      | Attack Multiplier | Detection Sound Level |
+| :---------: | :------------: | :----------------: | :---------------: | :-------------------: |
+|  Battleaxe  |   TwoHandAxe   | WeapTypeBattleaxe  |         1         |         Loud          |
+|     Bow     |      Bow       |    WeapTypeBow     |         1         |        Silent         |
+|  Crossbow   |    Crossbow    |    WeapTypeBow     |         1         |        Silent         |
+|   Dagger    | OneHandDagger  |   WeapTypeDagger   |         1         |        Silent         |
+| Greatsword  |  TwoHandSword  | WeapTypeGreatsword |         1         |         Loud          |
+|    Mace     |  OneHandMace   |    WeapTypeMace    |         1         |        Normal         |
+|    Staff    |     Staff      |   WeapTypeStaff    |         1         |        Normal         |
+|    Sword    |  OneHandSword  |   WeapTypeSword    |         1         |        Normal         |
+|   War Axe   |   OneHandAxe   |   WeapTypeWarAxe   |         1         |        Normal         |
+|  Warhammer  |   TwoHandAxe   | WeapTypeWarhammer  |         1         |         Loud          |
 
-|   Armor Type   | Block Bash Impact Data Set  | Alternate Block Material |  Pickup Sound   |   Putdown Sound   | Priority |
-| :------------: | :-------------------------: | :----------------------: | :-------------: | :---------------: | :------: |
-|     Boots      |                             |                          |                 |                   |    10    |
-|    Circlet     |                             |                          |                 |                   |    8     |
-|    Clothes     |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    5     |
-|    Cuirass     |                             |                          |                 |                   |    5     |
-|   Gauntlets    |                             |                          |                 |                   |    10    |
-|     Gloves     |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    10    |
-|      Hat       |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    10    |
-|     Helmet     |                             |                          |                 |                   |    10    |
-|      Mask      |                             |                          |                 |                   |    12    |
-|    Necklace    |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    3     |
-|      Ring      |                             |                          |                 |                   |    5     |
-| Shield - Heavy | WPNBashShieldHeavyImpactSet |   MaterialShieldHeavy    |                 |                   |    0     |
-| Shield - Light | WPNBashShieldLightImpactSet |   MaterialShieldLight    |                 |                   |    0     |
-|     Shoes      |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    10    |
-
-## Armor Addon Combinations
-
-Important: Vampire races must always be in the same armor addon as their non-vampire counterparts.
-
-### Armor Addon 1 - Required\*
-
-- ArgonianRace
-- ArgonianRaceVampire
-- BretonRace\*
-- BretonRaceVampire\*
-- DarkElfRace\*
-- DarkElfRaceVampire\*
-- HighElfRace\*
-- HighElfRaceVampire\*
-- ImperialRace\*
-- ImperialRaceVampire\*
-- KhajiitRace
-- KhajiitRaceVampire
-- ManakinRace\*
-- NordRace\*
-- NordRaceVampire\*
-- OrcRace
-- OrcRaceVampire
-- RedguardRace\*
-- RedguardRaceVampire\*
-- WoodElfRace\*
-- WoodElfRaceVampire\*
-
-### Armor Addon 2 - Required\* (If Not In Armor Addon 1)
-
-- ArgonianRace\*
-- ArgonianRaceVampire\*
-- KhajiitRace
-- KhajiitRaceVampire
-- OrcRace
-- OrcRaceVampire
-
-### Armor Addon 3 - Required\* (If Not In Armor Addon 2)
-
-- KhajiitRace\*
-- KhajiitRaceVampire\*
-- OrcRace
-- OrcRaceVampire
-
-### Armor Addon 4 - Required\* (If Not In Armor Addon 4)
-
-- OrcRace\*
-- OrcRaceVampire\*
+| Weapon Type |     Impact Data Set     | Block Bash Impact Data Set | Alternate Block Material |  Attack Sound   | Attack Sound (2D) |      Attack Fail      |     Equip Sound     |     UnEquip Sound     |
+| :---------: | :---------------------: | :------------------------: | :----------------------: | :-------------: | :---------------: | :-------------------: | :-----------------: | :-------------------: |
+|  Battleaxe  |  WPNzAxeLargeImpactSet  |   WPNBashBluntImpactSet    | MaterialBlockBlunt2Hand  |                 |                   |     WPNSwing2Hand     |  WPNBlunt2HandDraw  | WPNBlunt2HandSheathe  |
+|     Bow     |   WPNzArrowImpactSet    |    WPNBashBowImpactSet     | MaterialBlockBowsStaves  |                 |                   | WPNSwingBladeMediumSD |    WPNBowDrawSD     |    WPNBowSheatheSD    |
+|  Crossbow   |    WPNzBoltImpactSet    |    WPNBashBowImpactSet     | MaterialBlockBowsStaves  | WPNCrossbowFire | WPNCrossbowFire2D | WPNSwingBladeMediumSD |  WPNCrossbowDrawSD  | WPNCrossbowSheatheSD  |
+|   Dagger    | WPNzBlade1HandImpactSet |   WPNBashBladeImpactSet    | MaterialBlockBlade1Hand  |                 |                   | WPNSwingBladeMediumSD | WPNBlade1HandDrawSD | WPNBlade1HandSheateSD |
+| Greatsword  | WPNzBlade2HandImpactSet |   WPNBashBladeImpactSet    | MaterialBlockBlade2Hand  |                 |                   |     WPNSwing2Hand     |  WPNBlade2HandDraw  | WPNBlade2HandSheathe  |
+|    Mace     |   WPNzBluntImpactSet    |   WPNBashBluntImpactSet    |    MaterialBlockBlunt    |                 |                   |  WPNSwingBlunt1Hand   | WPNMace1HandDrawSD  | WPNMace1HandSheatheSD |
+|    Staff    |                         |    WPNBashBowImpactSet     | MaterialBlockBowsStaves  |                 |                   | WPNSwingBladeMediumSD | WPNStaffHandDrawSD  | WPNStaffHandSheatheSD |
+|    Sword    | WPNzBlade1HandImpactSet |   WPNBashBladeImpactSet    | MaterialBlockBlade1Hand  |                 |                   | WPNSwingBladeMediumSD | WPNBlade1HandDrawSD | WPNBlade1HandSheateSD |
+|   War Axe   |    WPNzAxeImpactSet     |    WPNBlockAxeImpactSet    |     MaterialBlockAxe     |                 |                   |  WPNSwingBladeAxeSD   |  WPNAxe1HandDrawSD  |  WPNAxe1HandSheateSD  |
+|  Warhammer  | WPNzBlunt2HandImpactSet |   WPNBashBluntImpactSet    | MaterialBlockBlunt2Hand  |                 |                   |     WPNSwing2Hand     |  WPNBlunt2HandDraw  | WPNBlunt2HandSheathe  |
