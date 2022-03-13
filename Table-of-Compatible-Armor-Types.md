@@ -2,97 +2,97 @@
 
 ## Determining Compatibility
 
-In order for Armors to be compatible their forms MUST have the following:
+In order for armors to be functionally compatible the armor must be marked playable and the following must be true:
 
-1. The Armor form must use exactly the same listed armor slots and armor class as a type on the table below, that is the armors type.
-1. The Armor must have exactly the same number of Armor Addons as listed in the table below for that armors type.
-1. Each Armor Addon the Armor has must match up armor slots and races with exactly one Armor Addon listed in the table below for that armors type.
+1. The armor's type, determined by the combination of at least one keyword and exactly one slot set should occur in the first table below.
+1. The armor should not have any scripts attached to it's base form. However additional keywords will be copied to the transmuted armor.
+1. Fields in the first table below should match the armor record for that armor type according to the following rules.
+1. The armor should contain one set from the valid slot sets listed in the table for that armor type.
+1. The armor should contain one or more armor addons which handle the armor addon combinations listed [here](#armor-addon-combinations). Additional armor addons and races are ignored.
 
-### Armor Compatibility Table
+Fields in the second table below should match the armor record and all armor addon records to be visually compatible, but are not required for functional compatability. Please note the value for weapon adjust is the minimum value needed not to clip with any combination of transmuted armors of that type. In practice meeting this value may cause weapons to float away from the majority of armors, the value is still listed for clarity.
 
-| Armor Type      | Armor Slots | Armor Class | Armor Addons                                    |
-| :--------:      | :---------: | :---------: | :---------------------------------------------: |
-| Amulet          | 35          | None        | [Amulet Armor Addon 1](#Amulet-Armor-Addon-1)   | AncientNordAmulet
-| Boots - Light   | 37          | Light       | [Boots Armor Addon 1](#Boots-Armor-Addon-1)     | ArmorBanditBoots
-| Cuirass - Light | 32          | Light       | [Cuirass Armor Addon 1](#Cuirass-Armor-Addon-1) | ArmorBanditCuirass
-| Full Clothing   | 32, 33, 37  | [1](#Full-Clothing-AA-1)   | ArmorAfflicted
+## Armor Compatibility Table
 
-### Armor Addon List
+|   Armor Type   |            Keywords            |      Valid Slot Sets       |
+| :------------: | :----------------------------: | :------------------------: |
+|     Boots      |           ArmorBoots           |            [37]            |
+|    Circlet     |        ClothingCirclet         |            [42]            |
+|    Clothes     |  ArmorClothing, ClothingBody   |     [32], [31, 32, 42]     |
+|    Cuirass     |          ArmorCuirass          |            [32]            |
+|   Gauntlets    |         ArmorGauntlets         |            [33]            |
+|     Gloves     |         ArmorClothing          |            [33]            |
+|      Hat       |  ArmorClothing, ClothingHead   |       [42], [31, 42]       |
+|     Helmet     |          ArmorHelmet           | [31, 42], [30, 31, 42, 43] |
+|      Mask      |          ArmorHelmet           |          [30, 42]          |
+|    Necklace    | ArmorJewelry, ClothingNecklace |            [35]            |
+|      Ring      |   ArmorJewelry, ClothingRing   |            [36]            |
+| Shield - Heavy |          ArmorShield           |            [39]            |
+| Shield - Light |          ArmorShield           |            [39]            |
+|     Shoes      |  ArmorClothing, ClothingFeet   |            [37]            |
 
----
+|   Armor Type   | Block Bash Impact Data Set  | Alternate Block Material |  Pickup Sound   |   Putdown Sound   | Priority |
+| :------------: | :-------------------------: | :----------------------: | :-------------: | :---------------: | :------: |
+|     Boots      |                             |                          |                 |                   |    10    |
+|    Circlet     |                             |                          |                 |                   |    8     |
+|    Clothes     |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    5     |
+|    Cuirass     |                             |                          |                 |                   |    5     |
+|   Gauntlets    |                             |                          |                 |                   |    10    |
+|     Gloves     |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    10    |
+|      Hat       |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    10    |
+|     Helmet     |                             |                          |                 |                   |    10    |
+|      Mask      |                             |                          |                 |                   |    12    |
+|    Necklace    |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    3     |
+|      Ring      |                             |                          |                 |                   |    5     |
+| Shield - Heavy | WPNBashShieldHeavyImpactSet |   MaterialShieldHeavy    |                 |                   |    0     |
+| Shield - Light | WPNBashShieldLightImpactSet |   MaterialShieldLight    |                 |                   |    0     |
+|     Shoes      |                             |                          | ITMClothingUpSD | ITMClothingDownSD |    10    |
 
-#### Amulet Armor Addon 1
+## Armor Addon Combinations
 
->Armor Slots: 35
-><details>
-><summary>Races</summary>
->
->- ArgonianRaceVampire
->- BretonRace
->- BretonRaceVampire
->- DA13AfflictedRace
->- DarkElfRace
->- DarkElfRaceVampire
->- DLC1NordRace
->- DLC2MiraakRace
->- ElderRace
->- ElderRaceVampire
->- HighElfRace
->- HighElfRaceVampire
->- ImperialRace
->- ImperialRaceVampire
->- KhajiitRace
->- KhajiitRaceVampire
->- NordRace
->- OrcRace
->- OrcRaceVampire
->- RedguardRace
->- RedguardRaceVampire
->- WoodElfRace
->- WoodElfRaceVampire
->
-></details>
+Important: Vampire races must always be in the same armor addon as their non-vampire counterparts.
 
-#### Boots Armor Addon 1
+### Armor Addon 1 - Required\*
 
->Armor Slots: 37
-><details>
-><summary>Races</summary>
->
->- ArgonianRace
->- ArgonianRaceVampire
->- BretonRace
->- BretonRaceVampire
->- DA13AfflictedRace
->- DarkElfRace
->- DarkElfRaceVampire
->- DLC1NordRace
->- DLC2MiraakRace
->- ElderRace
->- ElderRaceVampire
->- HighElfRace
->- HighElfRaceVampire
->- ImperialRace
->- ImperialRaceVampire
->- KhajiitRace
->- KhajiitRaceVampire
->- ManakinRace
->- NordRace
->- NordRaceVampire
->- OrcRace
->- OrcRaceVampire
->- RedguardRace
->- RedguardRaceVampire
->- WoodElfRace
->- WoodElfRaceVampire
->
-></details>
+- ArgonianRace
+- ArgonianRaceVampire
+- BretonRace\*
+- BretonRaceVampire\*
+- DarkElfRace\*
+- DarkElfRaceVampire\*
+- HighElfRace\*
+- HighElfRaceVampire\*
+- ImperialRace\*
+- ImperialRaceVampire\*
+- KhajiitRace
+- KhajiitRaceVampire
+- ManakinRace\*
+- NordRace\*
+- NordRaceVampire\*
+- OrcRace
+- OrcRaceVampire
+- RedguardRace\*
+- RedguardRaceVampire\*
+- WoodElfRace\*
+- WoodElfRaceVampire\*
 
-#### Cuirass Armor Addon 1
+### Armor Addon 2 - Required\* (If Not In Armor Addon 1)
 
-#### Full Clothing AA 1 Races
+- ArgonianRace\*
+- ArgonianRaceVampire\*
+- KhajiitRace
+- KhajiitRaceVampire
+- OrcRace
+- OrcRaceVampire
 
-<details>
+### Armor Addon 3 - Required\* (If Not In Armor Addon 2)
 
--
-</details>
+- KhajiitRace\*
+- KhajiitRaceVampire\*
+- OrcRace
+- OrcRaceVampire
+
+### Armor Addon 4 - Required\* (If Not In Armor Addon 4)
+
+- OrcRace\*
+- OrcRaceVampire\*
