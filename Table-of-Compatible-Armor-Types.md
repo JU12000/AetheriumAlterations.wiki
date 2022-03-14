@@ -17,7 +17,7 @@ Fields in the second table below should match the armor record and all armor add
 | Armor Type |            Keywords            |      Valid Slot Sets       |
 | :--------: | :----------------------------: | :------------------------: |
 |   Boots    |           ArmorBoots           |            [37]            |
-|  Circlet   |        ClothingCirclet         |            [42]            |
+|  Circlet   | ArmorJewelry, ClothingCirclet  |            [42]            |
 |  Clothes   |  ArmorClothing, ClothingBody   |     [32], [31, 32, 42]     |
 |  Cuirass   |          ArmorCuirass          |            [32]            |
 | Gauntlets  |         ArmorGauntlets         |            [33]            |
