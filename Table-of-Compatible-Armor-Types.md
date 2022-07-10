@@ -9,6 +9,7 @@ In order for armors to be functionally compatible the armor must be marked playa
 1. Fields in the first table below should match the armor record for that armor type according to the following rules.
 1. The armor should contain one set from the valid slot sets listed in the table for that armor type.
 1. The armor should contain one or more armor addons which handle the armor addon combinations listed [here](#armor-addon-combinations). Additional armor addons and races are ignored.
+1. The armor must be weight slider compatible (it should have two meshes, myarmorname_0.nif and myarmorname_1.nif). You can make armors weight slider compatible yourself using [Outfit Studio](https://www.nexusmods.com/skyrimspecialedition/mods/201)
 
 Fields in the second table below should match the armor record and all armor addon records to be visually compatible, but are not required for functional compatibility.
 
