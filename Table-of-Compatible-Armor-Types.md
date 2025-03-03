@@ -91,7 +91,7 @@ Important: Vampire races must always be in the same armor addon as their non-vam
 - OrcRace
 - OrcRaceVampire
 
-### Armor Addon 4 - Required\* (If Not In Armor Addon 4)
+### Armor Addon 4 - Required\* (If Not In Armor Addon 3)
 
 - OrcRace\*
 - OrcRaceVampire\*
